@@ -1,7 +1,10 @@
 node_modules/
 dist/
 .omc/
-.claude/
 *.local
 *.local.*
 .DS_Store
+
+# Per-developer agent setup. The shared guide is AGENTS.md (+ .agents/).
+CLAUDE.md
+.claude/
