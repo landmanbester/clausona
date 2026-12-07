@@ -1,7 +1,7 @@
 # AGENTS.md — working on clausona
 
 This file is the canonical guide for AI agents and new contributors. Read it before
-changing anything. `CLAUDE.md`, `.cursor/rules/` and
+changing anything. `.cursor/rules/` and
 `.github/copilot-instructions.md` point here.
 
 ## What this project is
